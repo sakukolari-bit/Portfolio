@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0A192F;
+    color: #E0F7FA;
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "menu main info"
+        "menu cards info"
+        "menu saapuminen info"
+        "footer footer footer";
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-rows: auto auto 1fr auto;
+    gap: 10px;
+    padding: 10px;
+    min-height: 100vh;
+}
+
+header {
+    grid-area: header;
+    background-color: #112240;
+    color: #FFD700;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.menu {
+    grid-area: menu;
+    background-color: #1565C0;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.menu div {
+    background-color: #00BFFF;
+    color: #0A192F;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+}
+
+main {
+    grid-area: main;
+    background-color: #1B2735;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid #00BFFF;
+}
+
+.saapuminen {
+    grid-area: saapuminen;
+    background-color: #1B2735;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid #00BFFF;
+    margin-top: 10px;
+}
+
+.info {
+    grid-area: info;
+    background-color: #1B2735;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.cards {
+    grid-area: cards;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 7px;
+}
+
+.cards div {
+    background-color: #1565C0;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+footer {
+    grid-area: footer;
+    background-color: #112240;
+    color: #FFD700;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+@media (max-width: 800px) {
+    body {
+        grid-template-areas:
+            "header"
+            "menu"
+            "main"
+            "cards"
+            "saapuminen"
+            "info"
+            "footer";
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 1400px) {
+    body {
+        padding: 40px;
+        gap: 25px;
+    }
+}
